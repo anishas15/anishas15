@@ -2,7 +2,7 @@
 
 # Anisha Sehgal
 
-**Electronics & Communication Engineering student**
+**Electronics & Communication Engineering student @ Jaypee Institute Of Information Technology**
 
 ## Focus
 
@@ -12,6 +12,6 @@
 | Communication | Public speaking, debating, Model United Nations |
 | Leadership | Taking initiative and bringing ideas to life |
 
-## What drives me
+## What drives me:
 
-I like building projects that solve real-world problems, and I'm always up for learning and experimenting.
+I like building projects that solve real-world problems, and I'm always up for learning and experimenting!
