@@ -4,9 +4,9 @@
 
 **Electronics & Communication Engineering student @ Jaypee Institute Of Information Technology**
 
-## Focus
+## Focus:
 
-| Area | What it includes: |
+| Area | What it includes |
 |---|---|
 | Tech | Embedded systems, C++, problem-solving |
 | Communication | Public speaking, debating, Model United Nations |
