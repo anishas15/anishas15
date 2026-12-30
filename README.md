@@ -1,16 +1,17 @@
-## Hi there 👋
+![Anisha Sehgal, Electronics and Communication Engineering student](banner.png)
 
-<!--
-**anishas15/anishas15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Anisha Sehgal
 
-Here are some ideas to get you started:
+**Electronics & Communication Engineering student**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus
+
+| Area | What it includes |
+|---|---|
+| Tech | Embedded systems, C++, problem-solving |
+| Communication | Public speaking, debating, Model United Nations |
+| Leadership | Taking initiative and bringing ideas to life |
+
+## What drives me
+
+I like building projects that solve real-world problems, and I'm always up for learning and experimenting.
